@@ -115,7 +115,7 @@
     "ajv-formats": "^3.0.1",
     "js-yaml": "^4.1.0",
     "json-to-zod": "^1.1.2",
-    "jsondiffpatch": "^0.6.0",
+    "jsondiffpatch": "^0.7.6",
     "jsonpath-plus": "^10.0.0",
     "papaparse": "^5.5.3",
     "quicktype-core": "^23.0.0",
